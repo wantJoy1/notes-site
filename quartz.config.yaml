@@ -1,0 +1,23 @@
+extends: default
+configuration:
+  analytics: null
+  baseUrl: notes.wantjoy.workers.dev
+  locale: ja-JP
+  pageTitle: notes
+  publishAssets: referenced
+plugins:
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/created-modified-date"
+    options:
+      priority:
+        - frontmatter
+        - filesystem
+  - source: "@quartz-community/explicit-publish"
+    enabled: true
+  - source: "@quartz-community/footer"
+    options:
+      links: null
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    options:
+      enableCheckbox: false
