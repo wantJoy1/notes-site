@@ -5,6 +5,12 @@ configuration:
   locale: ja-JP
   pageTitle: notes
   publishAssets: referenced
+  theme:
+    typography:
+      body:
+        includeItalic: false
+        name: Noto Sans JP
+      header: Noto Sans JP
 plugins:
   - source: "@quartz-community/cname"
     enabled: false
