@@ -2,6 +2,9 @@ extends: default
 configuration:
   analytics: null
   baseUrl: notes.wantjoy.workers.dev
+  contentIndex:
+    enableRSS: false
+    enableSiteMap: false
   locale: ja-JP
   pageTitle: notes
   publishAssets: referenced
@@ -12,6 +15,10 @@ configuration:
         name: Noto Sans JP
       header: Noto Sans JP
 plugins:
+  - source: "@quartz-community/backlinks"
+    enabled: false
+  - source: "@quartz-community/breadcrumbs"
+    enabled: false
   - source: "@quartz-community/cname"
     enabled: false
   - source: "@quartz-community/created-modified-date"
@@ -21,9 +28,21 @@ plugins:
         - filesystem
   - source: "@quartz-community/explicit-publish"
     enabled: true
+  - source: "@quartz-community/explorer"
+    enabled: false
+  - source: "@quartz-community/folder-page"
+    enabled: false
   - source: "@quartz-community/footer"
     options:
       links: null
+  - source: "@quartz-community/graph"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
   - source: "@quartz-community/obsidian-flavored-markdown"
     options:
       enableCheckbox: false
+  - source: "@quartz-community/search"
+    enabled: false
+  - source: "@quartz-community/tag-page"
+    enabled: false
